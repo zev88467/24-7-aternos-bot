@@ -1,14 +1,14 @@
 {
   "name": "AFK Bot",
   "bot-account": {
-    "username": "ZoraSMP",
-    "password": "20050518ms",
+    "username": "Zorasmp",
+    "password": "222344444",
     "type": "offline"
   },
   "server": {
     "ip": "zora-smp.aternos.me",
     "port": 22219,
-    "version": "26.2",
+    "version": "1.20.1",
     "try-creative": false
   },
   "position": {
@@ -32,8 +32,8 @@
       "repeat-delay": 120,
       "messages": [
         "I'm a regular player",
-        "Bruh",
-        "nothing"
+        "sus",
+        "sss"
       ]
     },
     "chat-log": true,
